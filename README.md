@@ -14,7 +14,7 @@
 
 ### 🔬 Research interests
 
-| | |
+| Area | Focus |
 |---|---|
 | **Systems for AI agents** | Sandboxing, safe execution environments, harness reliability |
 | **AI for systems** | Self-adapting, runtime-programmable systems that agents can safely modify |
