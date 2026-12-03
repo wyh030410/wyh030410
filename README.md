@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Yuhui Wang 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=M.S.+Computer+Science+%40+Stevens;Systems+for+AI+agents;Building+a+terminal+coding+agent+from+scratch;Making+agents+safe+to+run+on+real+machines" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=M.S.+Computer+Science+%40+Stevens;Agent+harnesses+and+the+systems+under+them;Building+a+terminal+coding+agent+from+scratch;Making+agents+safe+to+run+on+real+machines" alt="Typing intro" />
 </p>
 
 <p align="center">
   <a href="mailto:ywang513@stevens.edu"><img src="https://img.shields.io/badge/Email-ywang513%40stevens.edu-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Stevens-M.S.%20CS%20'27-A32638?style=flat-square" alt="Stevens M.S. CS 2027" />
-  <img src="https://img.shields.io/badge/Focus-Agent%20Systems-2EA043?style=flat-square" alt="Focus: agent systems" />
+  <img src="https://img.shields.io/badge/Focus-Agent%20Harnesses-2EA043?style=flat-square" alt="Focus: agent harnesses" />
 </p>
 
 ---
@@ -16,7 +16,8 @@
 
 | Area | Focus |
 |---|---|
-| **Systems for AI agents** | Sandboxing, safe execution environments, harness reliability |
+| **Agent harnesses** | Tool calling, permissions, context management, subagent orchestration |
+| **Systems for AI agents** | Sandboxing and safe execution environments underneath the harness |
 | **AI for systems** | Self-adapting, runtime-programmable systems that agents can safely modify |
 | **LLM serving infrastructure** | Gateways, routing, and cost control for model APIs |
 
