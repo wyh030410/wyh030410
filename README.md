@@ -55,4 +55,4 @@
 Open to research collaboration on agent systems: **ywang513@stevens.edu**
 ### Languages I use
 
-Go · TypeScript · Python · Java 
+
